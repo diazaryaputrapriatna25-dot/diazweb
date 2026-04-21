@@ -1,0 +1,9 @@
+{
+  "name": "YazzStore - MLBB Account & Joki",
+  "description": "Premium store for Mobile Legends accounts and professional rank boosting services with a sleek black and purple aesthetic.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
